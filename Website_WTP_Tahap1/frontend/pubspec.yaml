@@ -1,0 +1,27 @@
+name: labtrack_pro
+description: "LabTrack_Pro - Water Quality Analysis (Mobile & Web), arsitektur MVVM."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5        # state management (ViewModel <-> View)
+  http: ^1.6.0            # REST API
+  shared_preferences: ^2.5.6  # simpan token login
+  intl: any               # format tanggal (versi mengikuti flutter_localizations)
+  fl_chart: ^1.3.2        # grafik line chart
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
