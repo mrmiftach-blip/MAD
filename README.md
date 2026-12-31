@@ -79,22 +79,6 @@ Contoh body `POST /api/lab-data`:
 Server menghitung ulang shift dari `local_time` dan menolak jika berbeda, menolak nilai di luar range
 atau lebih dari 2 desimal, dan menolak key parameter yang tidak dikenal.
 
-### Akun awal
-
-| Role   | Email              | Password |
-|--------|--------------------|----------|
-| Admin  | sarah@gmail.com    | abcdef   |
-| User   | orang1..4@gmail.com| 111111 / 222222 / 333333 / 444444 |
-| Viewer | view1@gmail.com    | 111111   |
-| Viewer | view2@gmail.com    | 222222   |
-
-> ⚠️ Password demo ini sangat lemah. Sebelum dipakai sungguhan, ganti password di `scripts/seed.js`
-> (lalu `npm run seed` lagi) atau buat fitur ganti password.
-
-Hak akses dicek di **server** (middleware `authorize`), bukan hanya disembunyikan di UI:
-- **Admin**: lihat laporan, input, edit, hapus
-- **User**: input & lihat laporan
-- **Viewer**: hanya lihat laporan
 
 ## 3. Frontend (Flutter)
 
