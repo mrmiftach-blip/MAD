@@ -1,9 +1,0 @@
-@font-face { font-family: Archivo; src: url(/assets/fonts/archivo.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
-html { scroll-behavior: smooth; }
-body { margin: 0; }
-a { color: #0d4a5a; }
-a:hover { color: #7d1f26; }
-footer a:hover { color: #ffffff; }
-:focus-visible { outline: 3px solid #2f8fa8; outline-offset: 2px; }
-[hidden] { display: none !important; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
