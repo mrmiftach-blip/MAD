@@ -16,7 +16,7 @@ Aplikasi pencatatan & laporan **Water Quality Analysis (WTP)** untuk Mobile (And
 
 | Bagian    | Teknologi                                   | Folder       |
 |-----------|---------------------------------------------|--------------|
-| Database  | PostgreSQL 14+                              | `database/`  |
+| Database  | MySQL/MariaDB dari XAMPP.                   | `database/`  |
 | Backend   | Node.js 20+ · Express 5 · JWT · bcrypt      | `backend/`   |
 | Frontend  | Flutter 3.32+ · MVVM (provider) · fl_chart  | `frontend/`  |
 
